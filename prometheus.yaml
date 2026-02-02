@@ -1,0 +1,9 @@
+global:
+  scrape_interval: 5s # High frequency for demo purposes/debugging
+
+scrape_configs:
+  - job_name: 'payment-service'
+    scrape_interval: 5s
+    # In docker-compose, we can use the service name 'payment-service' as the host.
+    static_configs:
+      - targets: ['payment-service:8080']

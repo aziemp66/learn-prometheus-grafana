@@ -1,0 +1,33 @@
+# Build artifacts
+/payment-service
+/build/
+bin/
+
+# Git
+.git
+.gitignore
+
+# Docker
+.dockerignore
+docker-compose.yaml
+
+# Testing & Scripts
+k6-scripts/
+*.test
+
+# Documentation
+*.md
+METRICS_DOCUMENTATION.md
+
+# Environment
+.env
+.env.*
+
+# Monitoring config (if mounted via volume)
+prometheus.yaml
+grafana/
+
+# Go related
+vendor/
+pkg/
+mod/
